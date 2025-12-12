@@ -1,16 +1,35 @@
 # Deep Learning Starter
-A collection of various deep learning model architectures using TensorFlow, Keras, PyTorch and Lightning AI
 
-## Install Python 3.12
-https://www.python.org/downloads/
+A collection Deep Learning project Jupyter Notebook using PyTorch, TensorFlow and Transformers frameworks.
 
-Linux
+## Environment Setup (uv)
+
+Install UV (Python package manager)
+
+https://docs.astral.sh/uv/getting-started/installation
+
 ```
-sudo apt install python3 python3-pip python3-venv -y
+winget install --id=astral-sh.uv  -e
 ```
 
-## Environment setup
-1. Install required packages in a Python virtual environment.
+Install packages in a virtual environment.
+
+```
+uv python install
+uv sync
+cp .env.sample .env
+```
+
+Upgrade all packages.
+
+```
+uv lock --upgrade
+uv sync
+```
+
+## Environment Setup (pip)
+
+Install packages in a virtual environment.
 
 Windows
 ```
@@ -21,16 +40,15 @@ pip install -r requirements.txt
 
 Linux
 ```
+sudo apt install python3 python3-pip python3-venv -y
 python3 -m venv .venv
 source .venv/bin/activate
 pip3 install -r requirements.txt
 ```
 
-2. Install Jupyter Notebook extention in Visual Studio Code.
+Select virtual environment in VS Code to run the Notebook.
 
-3. Set the VS Code Runtime as the virtual environment and Run the scripts.
-
-## GPU support check
+## GPU Support Check
 ```
-python scripts\gpu_support_check.py
+uv run scripts\gpu_support_check.py
 ```
