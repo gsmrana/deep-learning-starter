@@ -4,23 +4,23 @@ A collection Deep Learning project Jupyter Notebook using PyTorch, TensorFlow an
 
 ## Environment Setup (uv)
 
-Install UV (Python package manager)
+Install Python and UV Package Manager
 
 https://docs.astral.sh/uv/getting-started/installation
 
 ```
+winget install --id Python.Python.3.12
 winget install --id=astral-sh.uv  -e
 ```
 
-Install packages in a virtual environment.
+Install packages in a virtual environment
 
 ```
-uv python install
 uv sync
 cp .env.sample .env
 ```
 
-Upgrade all packages.
+Upgrade all packages
 
 ```
 uv lock --upgrade
@@ -29,7 +29,7 @@ uv sync
 
 ## Environment Setup (pip)
 
-Install packages in a virtual environment.
+Install packages in a virtual environment
 
 Windows
 ```
@@ -46,7 +46,7 @@ source .venv/bin/activate
 pip3 install -r requirements.txt
 ```
 
-Select virtual environment in VS Code to run the Notebook.
+Select virtual environment in VS Code to run the Notebook
 
 ## GPU Support Check
 ```
